@@ -16,7 +16,7 @@
 
 [gootp/httpc](httpc) 封装的HTTP client，内部由一组worker负责发起http请求，规避启动海量goroutine。
 
-[gootp/node](node) 如果你需要类似erlang的多节点功能，你可以对这个库感兴趣。
+[gootp/node](node) 如果你需要类似erlang的多节点功能，你可能对这个库感兴趣。
 
 [gootp/rand](rand) 根据游戏随机特性，提供一些随机函数功能。
 
