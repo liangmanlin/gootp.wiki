@@ -52,9 +52,9 @@ type Actor struct {
 
 [gen_server]
 
-- `Start(newActor *Actor, args ...interface{}) (*Pid, interface{})` 期待一个匿名进程。
+- `Start(newActor *Actor, args ...interface{}) (*Pid, interface{})` 启动一个匿名进程。
 
-- `StartName(name string, newActor *Actor, args ...interface{}) (*Pid, interface{})` 期待一个带名字的进程。
+- `StartName(name string, newActor *Actor, args ...interface{}) (*Pid, interface{})` 启动一个带名字的进程。
 
 - `Cast(pid *Pid, msg interface{})` 向一个进程发生一个cast消息，你可以在`HandleCast`回调中处理。
 
