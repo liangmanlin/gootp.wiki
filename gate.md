@@ -26,7 +26,7 @@ HandleCast = func(context *kernel.Context, msg interface{}) {
 调用该api后，网络数据会以异步方式发送到目标进程，数据结构为：`[]byte`
 
 ```golang
-(c *Conn) StartReaderDecode(dest *kernel.Pid,decoder func([]byte)
+(c *Conn) StartReaderDecode(dest *kernel.Pid,decoder func([]byte)(int,interface{}))
 ```
 
 调用该api后，网络数据会以异步方式发送到目标进程，不同的是，会调用decoder函数先进行解包，这样的好处是，减少重复分配buffer的消耗。
