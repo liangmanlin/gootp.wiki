@@ -4,7 +4,7 @@
 
 框架并不限定你使用何种模式开发，你可以按自己需要取舍。
 
-一个使用该框架的完整例子 [go-game-engine]() ，强烈建议你直接fork该项目开始你的游戏之旅。
+一个使用该框架的完整例子 [go-game-server](https://github.com/liangmanlin/go-game-server) ，强烈建议你直接fork该项目开始你的游戏之旅。
 
 [gootp/kernel](kernel) 框架核心库，大部分库都依赖了这个核心，你需要预先启动 `kernel.KernelStart`。
 
