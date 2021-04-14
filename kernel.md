@@ -70,6 +70,28 @@ type Actor struct {
 
 - `CallTimeOut(pid *Pid, request interface{}, timeOut time.Duration) (bool, interface{})` 向一个进程发起同步调用，可以指定超时时间（秒）。
 
+[Context]
+
+也有一批类似的api
+
+- `(c *Context) CastName(name string, msg interface{})`
+
+- `(c *Context) CastNameNode(name string, node interface{}, msg interface{})`
+
+- `(c *Context) Cast(pid *Pid, msg interface{})`
+
+- `(c *Context) CallName(name string, request interface{}) (bool, interface{})`
+
+- `(c *Context) Call(pid *Pid, request interface{}) (bool, interface{})`
+
+- `(c *Context) CallNameNode(name string, node interface{}, request interface{}) (bool, interface{})`
+
+- `(c *Context) StartLink(newActor *Actor, args ...interface{}) (*Pid, interface{})`
+
+- `(c *Context) StartNameLink(name string, newActor *Actor, args ...interface{}) (*Pid, interface{})`
+
+更多可以自行查阅
+
 [supervisor]
 
 - `SupStart(name string, initChild []*SupChild) *Pid` 启动一个监控进程，如果传入了`initChild`，那么 child 也会被启动。
