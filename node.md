@@ -2,7 +2,7 @@
 
 这里推荐你使用 **node** 库，该库实现了类似`erlang/OTP`一样的多节点模式。
 
-你只需要在需要的时候，启动一下node服务即可。由于go无法像erlang一样从二进制中直接获得对象，所以夸节点传输这里是选择[gootp/gate/pb](gate/pb)作为打包协议。
+你只需要在需要的时候，启动一下node服务即可。由于go无法像erlang一样从二进制中直接获得对象，所以夸节点传输这里是选择[gootp/gate/pb](gate-pb)作为打包协议。
 
 - `Start(nodeName string, cookie string, defs []interface{})`
 
