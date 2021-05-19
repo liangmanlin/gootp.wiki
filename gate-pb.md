@@ -16,6 +16,10 @@ Tos 表示客户端发送给服务器。
 
 Toc 表示服务器发往客户端。
 
++ `func (c *Coder) EncodeBuff(proto interface{}, head int, buf []byte) (minBuf []byte)`
+
+  `Coder`新增了一个方法，用于重用buf，目前用在分布式节点打包数据上
+
 这里有一个定义例子：[pb_def.go](https://github.com/liangmanlin/go-game-server/blob/master/global/pb_def.go)
 
 
