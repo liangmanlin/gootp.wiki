@@ -130,4 +130,8 @@ kernel.KernelStart(initGame,stopGame)
 
   接管所有的日志小，你不需要担心线程安全问题，因为上层是单线程执行的。
 
+`kernel` 提供了一个特殊数据结构 `kernel.KMsg` 
+
+该数据结构可以直接发往分布式节点上，前提是你注册了`KMsg.Msg`到`node`中。
+
 更多api你可以通过Goland查阅。
