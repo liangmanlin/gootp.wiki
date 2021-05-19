@@ -16,6 +16,8 @@ Tos 表示客户端发送给服务器。
 
 Toc 表示服务器发往客户端。
 
++ 目前支持打包 `map[Struct]*Struct`的结构数据，你可以更自由的组合数据结构
+
 + `func (c *Coder) EncodeBuff(proto interface{}, head int, buf []byte) (minBuf []byte)`
 
   `Coder`新增了一个方法，用于重用buf，目前用在分布式节点打包数据上
