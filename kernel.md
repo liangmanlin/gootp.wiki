@@ -106,7 +106,7 @@ type Actor struct {
 
 [gootp/kernel/timer.go](https://github.com/liangmanlin/gootp/blob/master/kernel/timer.go) 提供类似`erlang:send_after`的功能。
 
-- `TimerStart(timerType timerType, pid *Pid, inv int64, msg interface{})`
+- `SendAfter(timerType timerType, pid *Pid, inv int64, msg interface{})`
 
 [logger]
 
@@ -128,7 +128,7 @@ kernel.KernelStart(initGame,stopGame)
 
 - `kernel.TouchLogger(writer io.Writer)`
 
-  接管所有的日志小，你不需要担心线程安全问题，因为上层是单线程执行的。
+  接管所有的日志消息，你不需要担心线程安全问题，因为上层是单线程执行的。
 
 `kernel` 提供了一个特殊数据结构 `kernel.KMsg` 
 
