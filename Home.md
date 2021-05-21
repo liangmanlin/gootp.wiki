@@ -8,7 +8,7 @@
 
 [gootp/kernel](kernel) 框架核心库，大部分库都依赖了这个核心，你需要预先启动 `kernel.KernelStart`。
 
-[gootp/db](db) 一个简单数据表映射库，默认使用mysql，可以实现自动创建，增删自动，同时把数据表映射到struct。
+[gootp/db](db) 一个简单数据表映射库，默认使用mysql，可以实现自动创建，增删字段，同时把数据表映射到struct。
 
 [gootp/gate](gate) 简单网关，这样你就不需要关注网络是如何实现的，专注业务实现，同时自带一个定长协议 [gootp/gate/pb](gate-pb)。
 
